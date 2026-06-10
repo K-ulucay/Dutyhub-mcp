@@ -122,8 +122,3 @@ claude mcp add dutyhub \
 5. **Tek ortam production'dır.** Denemeleri önce bir "Test" projesinde ve ayrı bir servis hesabıyla yapın.
 
 ---
-
-## Geliştiriciye iletilecek güvenlik notları (MCP'den bağımsız)
-
-- `GET /api/user` `[Authorize]` ile korunmuyor; token'sız tüm kullanıcıları döndürebiliyor.
-- `appsettings.json` içine DB şifresi, JWT secret ve SMTP şifresi commit edilmiş; repodan çıkarılıp rotasyonu önerilir.
