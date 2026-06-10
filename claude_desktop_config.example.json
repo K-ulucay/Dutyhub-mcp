@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "dutyhub": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/dutyhub-mcp/dist/index.js"],
+      "env": {
+        "DUTYHUB_EMAIL": "mcp-bot@dutyhub.net",
+        "DUTYHUB_PASSWORD": "REPLACE_WITH_PASSWORD",
+        "DUTYHUB_BASE_URL": "https://api.dutyhub.net/api"
+      }
+    }
+  }
+}
