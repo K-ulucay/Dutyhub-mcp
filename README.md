@@ -1,3 +1,4 @@
+https://dutyhub.net
 # DutyHub MCP Server
 
 Claude'un (Claude Desktop / Claude Code) **DutyHub** üzerinde otomatik olarak
